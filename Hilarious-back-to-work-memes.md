@@ -1,0 +1,8 @@
+You’ll have the whole day to get ready for your return to work and here’s what you can expect:
+At the end of the day, the prospect of returning to office can be rather dull. That is why these memes are so essential for your productivity levels at work.
+It’s going to be bleak and painful at times, but here’s a few memes to help ease you back into reality.
+Fun, casual games like this on Slack is a great way to start the day off on the right note. It helps break the ice, and introduce coworkers to each other. It helps employees come together!
+So that’s it for the latest batch of memes, suggestion and creativity boosters. We may have returned to work but that doesn’t mean we even need to stop dreaming about sunny days on the beach, a probably not-so-easy breakfast, nor do we need to stop doing good deeds like these!
+Sometimes, you need to know how to bring a smile back on your face. Have you been feeling down lately? It may be because of that little demon named boredom. Don't fear it! Finding out more about interesting world facts and tidbits can keep your mind off the little black cloud of awfulness overhead.
+We hope you enjoyed our list of 30+ funny back to work memes. If you want to get more information about memes, check out this Wikipedia article on [memes](https://www.ricotta.team/blog/back-to-work-memes).
+Remember that these memes are here to connect with you on a personal level. None of them were made to make fun of anyone or any situation, so don’t let that stop you from enjoying this collection. Whether you need a quick trigger laugh in the morning as you’re getting your coffee together or just want to giggle at something while hiding in the restroom at lunch, these funny memes will do the trick.
